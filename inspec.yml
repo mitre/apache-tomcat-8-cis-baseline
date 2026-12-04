@@ -4,6 +4,6 @@ maintainer: The MITRE Corporation
 copyright: The MITRE Corporation
 copyright_email: saf@groups.mitre.org
 license: Apache-2.0
-summary: "Inspec Validation Profile for Apache Tomcat 8 CIS"
+summary: "InSpec profile with tests mapped to the CIS Apache Tomcat 8 Benchmark"
 version: 0.1.1
 inspec_version: ">= 4.0"
